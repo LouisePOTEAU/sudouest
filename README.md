@@ -7,6 +7,21 @@ La comparaison ignore les majuscules, les accents, la ponctuation et le pluriel.
 
 > ⚠️ Ce package a été fait par une Toulousaine : le vocabulaire peut être un peu biaisé ! ⚠️
 
+## Structure
+
+```
+.
+├── pyproject.toml
+├── README.md
+├── src/sudouest/
+│   ├── __init__.py
+│   ├── cli.py        # commande `sudouest`
+│   ├── detect.py     # fonctions de détection
+│   └── vocab.txt     # vocabulaire du Sud-Ouest
+├── scripts/analyse.py
+└── tests/test_detect.py
+```
+
 ## Installation
 
 Depuis la racine du projet :
@@ -63,17 +78,11 @@ python -m pytest
 python -m pytest --doctest-modules src/sudouest
 ```
 
-## Structure
+## Documentation
 
-```
-.
-├── pyproject.toml
-├── README.md
-├── src/sudouest/
-│   ├── __init__.py
-│   ├── cli.py        # commande `sudouest`
-│   ├── detect.py     # fonctions de détection
-│   └── vocab.txt     # vocabulaire du Sud-Ouest
-├── scripts/analyse.py
-└── tests/test_detect.py
+```bash
+pip install -e ".[dev]"
+cd doc
+sphinx-build -b html source _build/html
+open _build/html/index.html
 ```
