@@ -86,3 +86,10 @@ cd doc
 sphinx-build -b html source _build/html
 open _build/html/index.html
 ```
+
+## Pistes d'amélioration
+
+- Tolérer les fautes de frappe : accepter un mot avec une lettre erronée
+  *(ex : « chocolatone » reconnu comme « chocolatine »)*.
+- Enrichir le vocabulaire et les expressions.
+- Reconnaître les lieux emblématiques du Sud-Ouest *(ex : le Capitole, la Garonne)*.
