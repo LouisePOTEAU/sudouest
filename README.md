@@ -1,9 +1,11 @@
 # sudouest
 
-Petit package Python qui indique si un mot, une expression ou une phrase
+Package Python qui indique si un mot, une expression ou une phrase
 contient du vocabulaire du Sud-Ouest (chocolatine, poche, gavé, il me tarde...).
 
 La comparaison ignore les majuscules, les accents, la ponctuation et le pluriel.
+
+> ⚠️ Ce package a été fait par une Toulousaine : le vocabulaire peut être un peu biaisé ! ⚠️
 
 ## Installation
 
@@ -11,7 +13,7 @@ Depuis la racine du projet :
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows : .venv\Scripts\activate
+source .venv/bin/activate       
 pip install -e .
 ```
 
