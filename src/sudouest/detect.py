@@ -51,7 +51,7 @@ def charger_expressions() -> dict[str, str]:
     }
 
 
-def _chercher(forme: str) -> str | None:
+def chercher(forme: str) -> str | None:
     """Cherche une forme normalisée, en acceptant un « s » final de pluriel.
 
     Args:
@@ -90,7 +90,7 @@ def est_du_sud_ouest(mot_ou_expression: str) -> bool:
         >>> est_du_sud_ouest("pain au chocolat")
         False
     """
-    return _chercher(normaliser(mot_ou_expression)) is not None
+    return chercher(normaliser(mot_ou_expression)) is not None
 
 
 def trouver_dans_phrase(phrase: str) -> list[str]:
@@ -117,7 +117,7 @@ def trouver_dans_phrase(phrase: str) -> list[str]:
     i = 0
     while i < len(mots):
         for n in range(min(taille_max, len(mots) - i), 0, -1):
-            forme = _chercher(" ".join(mots[i : i + n]))
+            forme = chercher(" ".join(mots[i : i + n]))
             if forme is not None:
                 trouves.append(forme)
                 i += n
